@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Manisha R – Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <span class="logo">Manisha R</span>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#internship">Internship</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="menu-toggle" onclick="toggleMenu()"><i class="fas fa-bars"></i></button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="about">
+    <div class="hero-content">
+      <p class="greeting">Hi, I'm</p>
+      <h1>Manisha R</h1>
+      <p class="tagline">B.E. Cybersecurity &nbsp;|&nbsp; Full Stack Developer &nbsp;|&nbsp; ML Enthusiast</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="#contact" class="btn-outline">Contact Me</a>
+      </div>
+      <div class="social-links">
+        <a href="https://github.com/manisharaja12" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/manisha-r-500aaa338" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="https://leetcode.com" target="_blank"><i class="fas fa-code"></i></a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="avatar-ring">
+        <img src="photo.jpg" alt="Manisha R" />
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <h2 class="section-title">Education</h2>
+    <div class="cards-grid">
+      <div class="card edu-card">
+        <div class="card-icon"><i class="fas fa-graduation-cap"></i></div>
+        <h3>B.E. (Cybersecurity)</h3>
+        <p class="institution">Sri Eshwar College of Engineering</p>
+        <p class="meta">CGPA: 7.73 &nbsp;|&nbsp; 2024–2028 (Current)</p>
+      </div>
+      <div class="card edu-card">
+        <div class="card-icon"><i class="fas fa-school"></i></div>
+        <h3>HSC</h3>
+        <p class="institution">Govt Girls Higher Secondary School</p>
+        <p class="meta">74.83% &nbsp;|&nbsp; 2022–2024</p>
+      </div>
+      <div class="card edu-card">
+        <div class="card-icon"><i class="fas fa-book"></i></div>
+        <h3>SSLC</h3>
+        <p class="institution">Govt Girls Higher Secondary School</p>
+        <p class="meta">87.4% &nbsp;|&nbsp; 2021–2022</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERNSHIP -->
+  <section id="internship" class="alt-bg">
+    <h2 class="section-title">Internship</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-body">
+          <div class="tl-header">
+            <h3>RAMPEX</h3>
+            <span class="badge">2025</span>
+          </div>
+          <p>Developed and deployed a <strong>Train Ticket Booking System</strong> using the MERN stack, implementing user authentication, ticket booking, and cloud deployment features.</p>
+          <div class="tech-tags">
+            <span>React.js</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>TailwindCSS</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="cards-grid">
+
+      <div class="card project-card">
+        <div class="project-icon"><i class="fas fa-align-left"></i></div>
+        <h3>Text Summarizer</h3>
+        <p class="project-year">2024</p>
+        <p>Web app that converts long text into short, meaningful summaries using <strong>Python & Django</strong> with database support.</p>
+        <div class="tech-tags">
+          <span>Python</span><span>Django</span>
+        </div>
+      </div>
+
+      <div class="card project-card">
+        <div class="project-icon"><i class="fas fa-dumbbell"></i></div>
+        <h3>Fitness Booking System</h3>
+        <p class="project-year">2025</p>
+        <p>Class booking and user registration platform for fitness centres built with <strong>Java Spring Boot</strong>.</p>
+        <div class="tech-tags">
+          <span>Java</span><span>Spring Boot</span>
+        </div>
+      </div>
+
+      <div class="card project-card">
+        <div class="project-icon"><i class="fas fa-shield-halved"></i></div>
+        <h3>IoT Intrusion Detection</h3>
+        <p class="project-year">2025</p>
+        <p>Smart IoT device intrusion detection system using <strong>Machine Learning & Cybersecurity</strong> techniques to identify possible intrusions.</p>
+        <div class="tech-tags">
+          <span>Python</span><span>ML</span><span>Cybersecurity</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications" class="alt-bg">
+    <h2 class="section-title">Certifications</h2>
+    <div class="cert-grid">
+      <div class="cert-card"><i class="fas fa-certificate"></i><span>Certificate in C Programming</span><small>Allison · 2024</small></div>
+      <div class="cert-card"><i class="fas fa-certificate"></i><span>C Programming</span><small>SoloLearn · 2024</small></div>
+      <div class="cert-card"><i class="fas fa-certificate"></i><span>Mastering DSA in C and C++</span><small>Udemy · 2025</small></div>
+      <div class="cert-card"><i class="fas fa-certificate"></i><span>Diploma in Python</span><small>Allison · 2025</small></div>
+      <div class="cert-card"><i class="fas fa-certificate"></i><span>SQL Basics</span><small>HackerRank · 2025</small></div>
+      <div class="cert-card"><i class="fas fa-certificate"></i><span>SQL Advanced</span><small>HackerRank · 2025</small></div>
+      <div class="cert-card"><i class="fas fa-certificate"></i><span>SQL Intermediate</span><small>HackerRank · 2025</small></div>
+      <div class="cert-card"><i class="fas fa-certificate"></i><span>Java Introduction</span><small>Udemy · 2025</small></div>
+      <div class="cert-card"><i class="fas fa-certificate"></i><span>Java Programming</span><small>SoloLearn · 2025</small></div>
+      <div class="cert-card"><i class="fas fa-certificate"></i><span>SQL Introduction</span><small>SoloLearn · 2025</small></div>
+    </div>
+  </section>
+
+  <!-- CODING PLATFORMS -->
+  <section id="coding">
+    <h2 class="section-title">Coding Platforms</h2>
+    <div class="platform-grid">
+      <div class="platform-card">
+        <i class="fas fa-code"></i>
+        <h4>LeetCode</h4>
+        <p>120+ problems solved</p>
+        <p class="rank">Global Rank: 3,240,908</p>
+      </div>
+      <div class="platform-card">
+        <i class="fas fa-laptop-code"></i>
+        <h4>SkillRack</h4>
+        <p>970+ problems solved</p>
+        <p class="rank">4 Certificates Earned</p>
+      </div>
+      <div class="platform-card">
+        <i class="fas fa-fire"></i>
+        <h4>TryHackMe</h4>
+        <p>Active learning streak</p>
+        <p class="rank">Cybersecurity Labs</p>
+      </div>
+      <div class="platform-card">
+        <i class="fas fa-trophy"></i>
+        <h4>CodeChef</h4>
+        <p>Competitive programming</p>
+        <p class="rank">Regular Solver</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="alt-bg">
+    <h2 class="section-title">Skills</h2>
+    <div class="skills-container">
+      <div class="skill-group">
+        <h4><i class="fas fa-terminal"></i> Programming</h4>
+        <div class="tech-tags">
+          <span>C</span><span>C++</span><span>Python</span><span>Java</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h4><i class="fas fa-globe"></i> Web Technologies</h4>
+        <div class="tech-tags">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h4><i class="fas fa-layer-group"></i> Frameworks</h4>
+        <div class="tech-tags">
+          <span>Django</span><span>Spring Boot</span><span>React.js</span><span>Node.js</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h4><i class="fas fa-database"></i> Database</h4>
+        <div class="tech-tags">
+          <span>MongoDB</span><span>MySQL</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h4><i class="fas fa-tools"></i> Tools</h4>
+        <div class="tech-tags">
+          <span>VS Code</span><span>GitHub</span><span>Eclipse</span><span>Jupyter</span><span>IntelliJ IDEA</span><span>Postman</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2 class="section-title">Contact</h2>
+    <div class="contact-box">
+      <a href="mailto:manisha.r2024csecs@sece.ac.in" class="contact-item">
+        <i class="fas fa-envelope"></i>
+        <span>manisha.r2024csecs@sece.ac.in</span>
+      </a>
+      <a href="tel:+919488946267" class="contact-item">
+        <i class="fas fa-phone"></i>
+        <span>+91 94889 46267</span>
+      </a>
+      <a href="https://www.linkedin.com/in/manisha-r-500aaa338" target="_blank" class="contact-item">
+        <i class="fab fa-linkedin"></i>
+        <span>linkedin.com/in/manisha-r-500aaa338</span>
+      </a>
+      <a href="https://github.com/manisharaja12" target="_blank" class="contact-item">
+        <i class="fab fa-github"></i>
+        <span>github.com/manisharaja12</span>
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    <p>Designed & Built by <strong>Manisha R</strong> · 2025</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
